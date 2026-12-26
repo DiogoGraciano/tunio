@@ -54,7 +54,7 @@ jobs:
         env:
           TAG: ${{ steps.version.outputs.tag }}
         run: |
-          git add package.json src-tauri/tauri.conf.json src-tauri/Cargo.toml
+          git add package.json src-tauri/tauri.conf.json src-tauri/Cargo.toml src-tauri/Cargo.lock
           if git diff --cached --quiet; then
             echo "Arquivos de versão já estavam em ${TAG}; nada para commitar."
           else

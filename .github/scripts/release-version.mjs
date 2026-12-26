@@ -161,6 +161,13 @@ const updated = [
   replaceFirst("package.json", /^(\s*"version"\s*:\s*")[^"]+(")/m, nextVersion),
   replaceFirst("src-tauri/tauri.conf.json", /^(\s*"version"\s*:\s*")[^"]+(")/m, nextVersion),
   replaceFirst("src-tauri/Cargo.toml", /^(version\s*=\s*")[^"]+(")/m, nextVersion),
+  // Mantém o pacote `tunio` do Cargo.lock na mesma versão (evita o lock
+  // aparecer modificado em todo build local).
+  replaceFirst(
+    "src-tauri/Cargo.lock",
+    /(\[\[package\]\]\nname = "tunio"\nversion = ")[^"]+(")/,
+    nextVersion,
+  ),
 ].some(Boolean);
 
 console.log(
