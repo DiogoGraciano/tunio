@@ -1,0 +1,49 @@
+[package]
+name = "tunio"
+version = "0.1.0"
+description = "Player e gerenciador de downloads de música via addons no estilo Stremio e BitTorrent"
+authors = ["Tunio contributors"]
+edition = "2021"
+rust-version = "1.80"
+
+[lib]
+# The `_lib` suffix avoids a name clash with the binary on Windows.
+name = "tunio_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "fs", "io-util", "net"] }
+tokio-util = { version = "0.7", features = ["io"] }
+futures = "0.3"
+librqbit = { version = "9.1.0", default-features = false, features = ["rust-tls"] }
+reqwest = { version = "0.13", default-features = false, features = ["json", "rustls"] }
+axum = "0.8"
+rusqlite = { version = "0.44", features = ["bundled"] }
+fs2 = "0.4"
+lofty = "0.26"
+url = "2"
+percent-encoding = "2"
+anyhow = "1"
+regex = "1"
+parking_lot = "0.12"
+unicode-normalization = "0.1"
+thiserror = "2"
+rand = "0.9"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+panic = "abort"
+strip = true

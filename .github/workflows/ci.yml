@@ -1,0 +1,50 @@
+name: CI
+
+# Roda em pull requests e manualmente: type-check/build do frontend e testes do
+# backend Rust. O build de todas as plataformas + release acontece no fluxo
+# "Release", disparado a cada push na main.
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Testes (Rust + frontend)
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Instalar dependências do sistema
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev \
+            patchelf build-essential libssl-dev
+
+      - name: Instalar Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Instalar Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache do Cargo
+        uses: swatinem/rust-cache@v2
+        with:
+          workspaces: "./src-tauri -> target"
+          key: ci
+
+      - name: Instalar dependências do frontend
+        run: bun install --frozen-lockfile
+
+      - name: Build do frontend (tsc + vite)
+        run: bun run build
+
+      - name: Testes do backend
+        run: cargo test --manifest-path src-tauri/Cargo.toml

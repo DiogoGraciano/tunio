@@ -1,0 +1,10 @@
+{
+  "name": "tunio-demo-addon",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Addon de demonstração do Tunio no formato Stremio (álbuns e torrents fictícios)",
+  "type": "module",
+  "scripts": {
+    "start": "bun run server.ts"
+  }
+}
