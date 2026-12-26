@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "id": "triangulo-eletrico-circuitos-noturnos",
+    "type": "music",
+    "name": "Triângulo Elétrico - Circuitos Noturnos",
+    "poster": "https://diogograciano.github.io/tunio/posters/triangulo-eletrico.svg",
+    "background": "https://diogograciano.github.io/tunio/posters/triangulo-eletrico.svg",
+    "description": "Álbum fictício de synthwave com batidas analógicas, arpejos cintilantes e clima de estrada à noite.",
+    "releaseInfo": "2023",
+    "genres": [
+      "Fictício"
+    ],
+    "videos": [
+      {
+        "id": "triangulo-eletrico-circuitos-noturnos:1",
+        "title": "Neon de Abril",
+        "episode": 1,
+        "released": "2023-01-01T00:00:00.000Z",
+        "thumbnail": "https://diogograciano.github.io/tunio/posters/triangulo-eletrico.svg"
+      },
+      {
+        "id": "triangulo-eletrico-circuitos-noturnos:2",
+        "title": "Circuito Aberto",
+        "episode": 2,
+        "released": "2023-01-01T00:00:00.000Z",
+        "thumbnail": "https://diogograciano.github.io/tunio/posters/triangulo-eletrico.svg"
+      },
+      {
+        "id": "triangulo-eletrico-circuitos-noturnos:3",
+        "title": "Rodovia 101",
+        "episode": 3,
+        "released": "2023-01-01T00:00:00.000Z",
+        "thumbnail": "https://diogograciano.github.io/tunio/posters/triangulo-eletrico.svg"
+      },
+      {
+        "id": "triangulo-eletrico-circuitos-noturnos:4",
+        "title": "Pulso Analógico",
+        "episode": 4,
+        "released": "2023-01-01T00:00:00.000Z",
+        "thumbnail": "https://diogograciano.github.io/tunio/posters/triangulo-eletrico.svg"
+      },
+      {
+        "id": "triangulo-eletrico-circuitos-noturnos:5",
+        "title": "Depois da Meia-Noite",
+        "episode": 5,
+        "released": "2023-01-01T00:00:00.000Z",
+        "thumbnail": "https://diogograciano.github.io/tunio/posters/triangulo-eletrico.svg"
+      }
+    ]
+  }
+}

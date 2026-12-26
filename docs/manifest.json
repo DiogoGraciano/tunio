@@ -1,0 +1,45 @@
+{
+  "id": "org.tunio.demo.pages",
+  "version": "1.0.0",
+  "name": "Tunio Demo Público (fictício)",
+  "description": "Versão estática do addon de demonstração do Tunio, servida pelo GitHub Pages. Os álbuns e torrents são fictícios (não têm pares reais). A busca é feita pelo próprio aplicativo sobre o catálogo.",
+  "logo": "https://diogograciano.github.io/tunio/logo.svg",
+  "background": "https://diogograciano.github.io/tunio/logo.svg",
+  "types": [
+    "music"
+  ],
+  "resources": [
+    "catalog",
+    {
+      "name": "meta",
+      "types": [
+        "music"
+      ]
+    },
+    {
+      "name": "stream",
+      "types": [
+        "music"
+      ]
+    }
+  ],
+  "catalogs": [
+    {
+      "type": "music",
+      "id": "ficticios",
+      "name": "Álbuns fictícios",
+      "extra": []
+    }
+  ],
+  "idPrefixes": [
+    "aurora-de-vidro-sessoes-do-farol",
+    "triangulo-eletrico-circuitos-noturnos",
+    "helena-duarte-caderno-de-chuva",
+    "banda-horizonte-mare-alta",
+    "duo-neblina-noturno-em-do",
+    "coletivo-ipe-raizes"
+  ],
+  "behaviorHints": {
+    "adult": false
+  }
+}

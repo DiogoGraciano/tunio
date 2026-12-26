@@ -1,0 +1,64 @@
+{
+  "streams": [
+    {
+      "name": "Tunio Demo\nFLAC 24-bit/96 kHz",
+      "title": "Duo Neblina - Noturno em Dó [FLAC 24-bit/96 kHz]",
+      "description": "Álbum fictício · 3 faixas · .flac",
+      "infoHash": "30a8ffc9c91c429e75f693f132f405e399235ad0",
+      "seeders": 148,
+      "behaviorHints": {
+        "filename": "Duo Neblina - Noturno em Dó [FLAC 24-bit-96 kHz].flac",
+        "videoSize": 432013312
+      },
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.tracker.cl:1337/announce"
+      ]
+    },
+    {
+      "name": "Tunio Demo\nFLAC 16-bit/44.1 kHz",
+      "title": "Duo Neblina - Noturno em Dó [FLAC 16-bit/44.1 kHz]",
+      "description": "Álbum fictício · 3 faixas · .flac",
+      "infoHash": "db390632b392988daa6248b471b39602dcf26c39",
+      "seeders": 92,
+      "behaviorHints": {
+        "filename": "Duo Neblina - Noturno em Dó [FLAC 16-bit-44.1 kHz].flac",
+        "videoSize": 247463936
+      },
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.tracker.cl:1337/announce"
+      ]
+    },
+    {
+      "name": "Tunio Demo\nMP3 320 kbps",
+      "title": "Duo Neblina - Noturno em Dó [MP3 320 kbps]",
+      "description": "Álbum fictício · 3 faixas · .mp3",
+      "infoHash": "589cc6891fa8440bd9a925d25b0677bde30f640e",
+      "seeders": 57,
+      "behaviorHints": {
+        "filename": "Duo Neblina - Noturno em Dó [MP3 320 kbps].mp3",
+        "videoSize": 60817408
+      },
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.tracker.cl:1337/announce"
+      ]
+    },
+    {
+      "name": "Tunio Demo\nMP3 128 kbps",
+      "title": "Duo Neblina - Noturno em Dó [MP3 128 kbps]",
+      "description": "Álbum fictício · 3 faixas · .mp3",
+      "infoHash": "520f4c2f70df219a1fd390522bb45133033290a5",
+      "seeders": 21,
+      "behaviorHints": {
+        "filename": "Duo Neblina - Noturno em Dó [MP3 128 kbps].mp3",
+        "videoSize": 25165824
+      },
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.tracker.cl:1337/announce"
+      ]
+    }
+  ]
+}

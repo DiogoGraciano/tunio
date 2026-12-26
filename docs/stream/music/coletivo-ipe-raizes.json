@@ -1,0 +1,49 @@
+{
+  "streams": [
+    {
+      "name": "Tunio Demo\nFLAC 16-bit/44.1 kHz",
+      "title": "Coletivo Ipê - Raízes [FLAC 16-bit/44.1 kHz]",
+      "description": "Álbum fictício · 4 faixas · .flac",
+      "infoHash": "c45231ca530b7d40d2e72def7756589fed62f2ef",
+      "seeders": 92,
+      "behaviorHints": {
+        "filename": "Coletivo Ipê - Raízes [FLAC 16-bit-44.1 kHz].flac",
+        "videoSize": 247463936
+      },
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.tracker.cl:1337/announce"
+      ]
+    },
+    {
+      "name": "Tunio Demo\nMP3 320 kbps",
+      "title": "Coletivo Ipê - Raízes [MP3 320 kbps]",
+      "description": "Álbum fictício · 4 faixas · .mp3",
+      "infoHash": "3dac24108efb19cd103cfd3434ae010548895a36",
+      "seeders": 57,
+      "behaviorHints": {
+        "filename": "Coletivo Ipê - Raízes [MP3 320 kbps].mp3",
+        "videoSize": 60817408
+      },
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.tracker.cl:1337/announce"
+      ]
+    },
+    {
+      "name": "Tunio Demo\nMP3 128 kbps",
+      "title": "Coletivo Ipê - Raízes [MP3 128 kbps]",
+      "description": "Álbum fictício · 4 faixas · .mp3",
+      "infoHash": "784db8c52d11408196559c953fd3015daf841503",
+      "seeders": 21,
+      "behaviorHints": {
+        "filename": "Coletivo Ipê - Raízes [MP3 128 kbps].mp3",
+        "videoSize": 25165824
+      },
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.tracker.cl:1337/announce"
+      ]
+    }
+  ]
+}

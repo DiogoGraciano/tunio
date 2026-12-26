@@ -1,0 +1,49 @@
+{
+  "streams": [
+    {
+      "name": "Tunio Demo\nFLAC 24-bit/96 kHz",
+      "title": "Helena Duarte - Caderno de Chuva [FLAC 24-bit/96 kHz]",
+      "description": "Álbum fictício · 5 faixas · .flac",
+      "infoHash": "d9ca959feb2a0ee5d4ed1202ce9a5a985563575d",
+      "seeders": 148,
+      "behaviorHints": {
+        "filename": "Helena Duarte - Caderno de Chuva [FLAC 24-bit-96 kHz].flac",
+        "videoSize": 432013312
+      },
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.tracker.cl:1337/announce"
+      ]
+    },
+    {
+      "name": "Tunio Demo\nFLAC 16-bit/44.1 kHz",
+      "title": "Helena Duarte - Caderno de Chuva [FLAC 16-bit/44.1 kHz]",
+      "description": "Álbum fictício · 5 faixas · .flac",
+      "infoHash": "3620373c6cce0520267bcf41bbcc56c061234952",
+      "seeders": 92,
+      "behaviorHints": {
+        "filename": "Helena Duarte - Caderno de Chuva [FLAC 16-bit-44.1 kHz].flac",
+        "videoSize": 247463936
+      },
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.tracker.cl:1337/announce"
+      ]
+    },
+    {
+      "name": "Tunio Demo\nMP3 320 kbps",
+      "title": "Helena Duarte - Caderno de Chuva [MP3 320 kbps]",
+      "description": "Álbum fictício · 5 faixas · .mp3",
+      "infoHash": "9ff11a5ccf6fd9355e4ec51e9e070bfeaf39f94e",
+      "seeders": 57,
+      "behaviorHints": {
+        "filename": "Helena Duarte - Caderno de Chuva [MP3 320 kbps].mp3",
+        "videoSize": 60817408
+      },
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.tracker.cl:1337/announce"
+      ]
+    }
+  ]
+}

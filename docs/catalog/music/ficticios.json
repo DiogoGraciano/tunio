@@ -1,0 +1,76 @@
+{
+  "metas": [
+    {
+      "id": "aurora-de-vidro-sessoes-do-farol",
+      "type": "music",
+      "name": "Aurora de Vidro - Sessões do Farol",
+      "poster": "https://diogograciano.github.io/tunio/posters/aurora-de-vidro.svg",
+      "description": "Álbum fictício de jazz de câmara gravado ao vivo em um estúdio pequeno, com piano, contrabaixo e sopros quentes.",
+      "releaseInfo": "2024",
+      "genres": [
+        "Fictício"
+      ],
+      "addon": "Tunio Demo"
+    },
+    {
+      "id": "triangulo-eletrico-circuitos-noturnos",
+      "type": "music",
+      "name": "Triângulo Elétrico - Circuitos Noturnos",
+      "poster": "https://diogograciano.github.io/tunio/posters/triangulo-eletrico.svg",
+      "description": "Álbum fictício de synthwave com batidas analógicas, arpejos cintilantes e clima de estrada à noite.",
+      "releaseInfo": "2023",
+      "genres": [
+        "Fictício"
+      ],
+      "addon": "Tunio Demo"
+    },
+    {
+      "id": "helena-duarte-caderno-de-chuva",
+      "type": "music",
+      "name": "Helena Duarte - Caderno de Chuva",
+      "poster": "https://diogograciano.github.io/tunio/posters/helena-duarte.svg",
+      "description": "Álbum fictício de MPB intimista: voz e violão em canções curtas sobre quintais, janelas e tardes cinzentas.",
+      "releaseInfo": "2022",
+      "genres": [
+        "Fictício"
+      ],
+      "addon": "Tunio Demo"
+    },
+    {
+      "id": "banda-horizonte-mare-alta",
+      "type": "music",
+      "name": "Banda Horizonte - Maré Alta",
+      "poster": "https://diogograciano.github.io/tunio/posters/banda-horizonte.svg",
+      "description": "Álbum fictício de rock costeiro com guitarras abertas, refrões de estádio e letras sobre cais e vento sul.",
+      "releaseInfo": "2021",
+      "genres": [
+        "Fictício"
+      ],
+      "addon": "Tunio Demo"
+    },
+    {
+      "id": "duo-neblina-noturno-em-do",
+      "type": "music",
+      "name": "Duo Neblina - Noturno em Dó",
+      "poster": "https://diogograciano.github.io/tunio/posters/duo-neblina.svg",
+      "description": "Álbum fictício de piano e violoncelo em três noturnos minimalistas, gravado em alta resolução.",
+      "releaseInfo": "2025",
+      "genres": [
+        "Fictício"
+      ],
+      "addon": "Tunio Demo"
+    },
+    {
+      "id": "coletivo-ipe-raizes",
+      "type": "music",
+      "name": "Coletivo Ipê - Raízes",
+      "poster": "https://diogograciano.github.io/tunio/posters/coletivo-ipe.svg",
+      "description": "Álbum fictício instrumental que mistura viola caipira, flautas e percussão de mão em quatro movimentos.",
+      "releaseInfo": "2020",
+      "genres": [
+        "Fictício"
+      ],
+      "addon": "Tunio Demo"
+    }
+  ]
+}

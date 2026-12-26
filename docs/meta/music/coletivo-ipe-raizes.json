@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "coletivo-ipe-raizes",
+    "type": "music",
+    "name": "Coletivo Ipê - Raízes",
+    "poster": "https://diogograciano.github.io/tunio/posters/coletivo-ipe.svg",
+    "background": "https://diogograciano.github.io/tunio/posters/coletivo-ipe.svg",
+    "description": "Álbum fictício instrumental que mistura viola caipira, flautas e percussão de mão em quatro movimentos.",
+    "releaseInfo": "2020",
+    "genres": [
+      "Fictício"
+    ],
+    "videos": [
+      {
+        "id": "coletivo-ipe-raizes:1",
+        "title": "Raiz",
+        "episode": 1,
+        "released": "2020-01-01T00:00:00.000Z",
+        "thumbnail": "https://diogograciano.github.io/tunio/posters/coletivo-ipe.svg"
+      },
+      {
+        "id": "coletivo-ipe-raizes:2",
+        "title": "Folha",
+        "episode": 2,
+        "released": "2020-01-01T00:00:00.000Z",
+        "thumbnail": "https://diogograciano.github.io/tunio/posters/coletivo-ipe.svg"
+      },
+      {
+        "id": "coletivo-ipe-raizes:3",
+        "title": "Tronco",
+        "episode": 3,
+        "released": "2020-01-01T00:00:00.000Z",
+        "thumbnail": "https://diogograciano.github.io/tunio/posters/coletivo-ipe.svg"
+      },
+      {
+        "id": "coletivo-ipe-raizes:4",
+        "title": "Copa",
+        "episode": 4,
+        "released": "2020-01-01T00:00:00.000Z",
+        "thumbnail": "https://diogograciano.github.io/tunio/posters/coletivo-ipe.svg"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "id": "banda-horizonte-mare-alta",
+    "type": "music",
+    "name": "Banda Horizonte - Maré Alta",
+    "poster": "https://diogograciano.github.io/tunio/posters/banda-horizonte.svg",
+    "background": "https://diogograciano.github.io/tunio/posters/banda-horizonte.svg",
+    "description": "Álbum fictício de rock costeiro com guitarras abertas, refrões de estádio e letras sobre cais e vento sul.",
+    "releaseInfo": "2021",
+    "genres": [
+      "Fictício"
+    ],
+    "videos": [
+      {
+        "id": "banda-horizonte-mare-alta:1",
+        "title": "Maré Alta",
+        "episode": 1,
+        "released": "2021-01-01T00:00:00.000Z",
+        "thumbnail": "https://diogograciano.github.io/tunio/posters/banda-horizonte.svg"
+      },
+      {
+        "id": "banda-horizonte-mare-alta:2",
+        "title": "Cais Velho",
+        "episode": 2,
+        "released": "2021-01-01T00:00:00.000Z",
+        "thumbnail": "https://diogograciano.github.io/tunio/posters/banda-horizonte.svg"
+      },
+      {
+        "id": "banda-horizonte-mare-alta:3",
+        "title": "Vento Sul",
+        "episode": 3,
+        "released": "2021-01-01T00:00:00.000Z",
+        "thumbnail": "https://diogograciano.github.io/tunio/posters/banda-horizonte.svg"
+      },
+      {
+        "id": "banda-horizonte-mare-alta:4",
+        "title": "Sal e Ferrugem",
+        "episode": 4,
+        "released": "2021-01-01T00:00:00.000Z",
+        "thumbnail": "https://diogograciano.github.io/tunio/posters/banda-horizonte.svg"
+      }
+    ]
+  }
+}

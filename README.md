@@ -98,7 +98,8 @@ nenhum addon instalado.
 │   ├── capabilities/           # Permissões Tauri
 │   ├── icons/                  # Ícones gerados (desktop, Android, iOS)
 │   └── tauri.conf.json         # Janela, CSP, bundle
-├── examples/demo-addon/        # Addon de demonstração (Bun, conteúdo fictício)
+├── examples/demo-addon/        # Addon de demonstração (Bun, conteúdo fictício) + export-static.ts
+├── docs/                       # Addon de demonstração estático (servido pelo GitHub Pages)
 ├── src-tauri/gen/android/      # Projeto Android (customizado: ver notas na seção Android)
 ├── public/                     # Logo SVG
 └── package.json
@@ -181,7 +182,25 @@ release, porque tanto esse servidor local quanto addons em `http://` usam tráfe
 bun run examples/demo-addon/server.ts      # http://127.0.0.1:7010 (porta via PORT=...)
 ```
 
-Depois, no Tunio: **Addons → Instalar addon → `http://127.0.0.1:7010/manifest.json`**.
+Depois, no Tunio: **Addons → Instalar addon → `http://127.0.0.1:7010/manifest.json`**
+(no emulador Android, use `http://10.0.2.2:7010/manifest.json`).
+
+**Addon público de teste (sem rodar nada):** a versão estática do addon fica em `docs/`, publicada
+pelo GitHub Pages — dá para instalar em qualquer dispositivo, inclusive no APK do Android:
+
+```text
+https://diogograciano.github.io/tunio/manifest.json
+```
+
+Ela serve os mesmos 6 álbuns fictícios (catálogo, metadados, streams, capas e logo). Como o Pages
+é estático, o catálogo não anuncia o extra `search`: o Tunio baixa o catálogo inteiro e filtra
+localmente por nome, descrição, ano e id — a busca funciona para artista/álbum/descrição/ano, mas
+não por nome de faixa. Para regenerar `docs/` depois de mudar o addon:
+
+```bash
+bun run examples/demo-addon/server.ts &        # servidor local em outra aba/processo
+bun run examples/demo-addon/export-static.ts   # reescreve docs/ com a URL pública
+```
 
 O addon serve manifesto, catálogo com busca, metadados, fontes, capas SVG e logo, tudo com álbuns
 e torrents **fictícios** (veja [examples/demo-addon](examples/demo-addon/server.ts)). Ele é útil

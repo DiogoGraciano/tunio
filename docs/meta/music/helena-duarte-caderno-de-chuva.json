@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "id": "helena-duarte-caderno-de-chuva",
+    "type": "music",
+    "name": "Helena Duarte - Caderno de Chuva",
+    "poster": "https://diogograciano.github.io/tunio/posters/helena-duarte.svg",
+    "background": "https://diogograciano.github.io/tunio/posters/helena-duarte.svg",
+    "description": "Álbum fictício de MPB intimista: voz e violão em canções curtas sobre quintais, janelas e tardes cinzentas.",
+    "releaseInfo": "2022",
+    "genres": [
+      "Fictício"
+    ],
+    "videos": [
+      {
+        "id": "helena-duarte-caderno-de-chuva:1",
+        "title": "Caderno de Chuva",
+        "episode": 1,
+        "released": "2022-01-01T00:00:00.000Z",
+        "thumbnail": "https://diogograciano.github.io/tunio/posters/helena-duarte.svg"
+      },
+      {
+        "id": "helena-duarte-caderno-de-chuva:2",
+        "title": "Janela do Cortiço",
+        "episode": 2,
+        "released": "2022-01-01T00:00:00.000Z",
+        "thumbnail": "https://diogograciano.github.io/tunio/posters/helena-duarte.svg"
+      },
+      {
+        "id": "helena-duarte-caderno-de-chuva:3",
+        "title": "Tarde Cinzenta",
+        "episode": 3,
+        "released": "2022-01-01T00:00:00.000Z",
+        "thumbnail": "https://diogograciano.github.io/tunio/posters/helena-duarte.svg"
+      },
+      {
+        "id": "helena-duarte-caderno-de-chuva:4",
+        "title": "Rua sem Saída",
+        "episode": 4,
+        "released": "2022-01-01T00:00:00.000Z",
+        "thumbnail": "https://diogograciano.github.io/tunio/posters/helena-duarte.svg"
+      },
+      {
+        "id": "helena-duarte-caderno-de-chuva:5",
+        "title": "Quintais",
+        "episode": 5,
+        "released": "2022-01-01T00:00:00.000Z",
+        "thumbnail": "https://diogograciano.github.io/tunio/posters/helena-duarte.svg"
+      }
+    ]
+  }
+}

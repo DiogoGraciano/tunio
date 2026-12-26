@@ -1,0 +1,64 @@
+{
+  "streams": [
+    {
+      "name": "Tunio Demo\nFLAC 24-bit/96 kHz",
+      "title": "Aurora de Vidro - Sessões do Farol [FLAC 24-bit/96 kHz]",
+      "description": "Álbum fictício · 5 faixas · .flac",
+      "infoHash": "0f161b6834309412a12f98dbc1747b8e124940d8",
+      "seeders": 148,
+      "behaviorHints": {
+        "filename": "Aurora de Vidro - Sessões do Farol [FLAC 24-bit-96 kHz].flac",
+        "videoSize": 432013312
+      },
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.tracker.cl:1337/announce"
+      ]
+    },
+    {
+      "name": "Tunio Demo\nFLAC 16-bit/44.1 kHz",
+      "title": "Aurora de Vidro - Sessões do Farol [FLAC 16-bit/44.1 kHz]",
+      "description": "Álbum fictício · 5 faixas · .flac",
+      "infoHash": "dccdff7d8f47167734ee3219d1a368ebc1f32110",
+      "seeders": 92,
+      "behaviorHints": {
+        "filename": "Aurora de Vidro - Sessões do Farol [FLAC 16-bit-44.1 kHz].flac",
+        "videoSize": 247463936
+      },
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.tracker.cl:1337/announce"
+      ]
+    },
+    {
+      "name": "Tunio Demo\nMP3 320 kbps",
+      "title": "Aurora de Vidro - Sessões do Farol [MP3 320 kbps]",
+      "description": "Álbum fictício · 5 faixas · .mp3",
+      "infoHash": "3cc18f413ca7cb688386726719849920693ea199",
+      "seeders": 57,
+      "behaviorHints": {
+        "filename": "Aurora de Vidro - Sessões do Farol [MP3 320 kbps].mp3",
+        "videoSize": 60817408
+      },
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.tracker.cl:1337/announce"
+      ]
+    },
+    {
+      "name": "Tunio Demo\nMP3 128 kbps",
+      "title": "Aurora de Vidro - Sessões do Farol [MP3 128 kbps]",
+      "description": "Álbum fictício · 5 faixas · .mp3",
+      "infoHash": "4876736366be06a30f07082bcd54d20232681933",
+      "seeders": 21,
+      "behaviorHints": {
+        "filename": "Aurora de Vidro - Sessões do Farol [MP3 128 kbps].mp3",
+        "videoSize": 25165824
+      },
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.tracker.cl:1337/announce"
+      ]
+    }
+  ]
+}

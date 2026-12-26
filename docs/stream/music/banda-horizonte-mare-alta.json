@@ -1,0 +1,34 @@
+{
+  "streams": [
+    {
+      "name": "Tunio Demo\nFLAC 16-bit/44.1 kHz",
+      "title": "Banda Horizonte - Maré Alta [FLAC 16-bit/44.1 kHz]",
+      "description": "Álbum fictício · 4 faixas · .flac",
+      "infoHash": "36abfbf282c121e4da66e187298875d677ad0ab2",
+      "seeders": 92,
+      "behaviorHints": {
+        "filename": "Banda Horizonte - Maré Alta [FLAC 16-bit-44.1 kHz].flac",
+        "videoSize": 247463936
+      },
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.tracker.cl:1337/announce"
+      ]
+    },
+    {
+      "name": "Tunio Demo\nMP3 320 kbps",
+      "title": "Banda Horizonte - Maré Alta [MP3 320 kbps]",
+      "description": "Álbum fictício · 4 faixas · .mp3",
+      "infoHash": "1e13ef00505fadec3f0123eb5434cb15a82932e9",
+      "seeders": 57,
+      "behaviorHints": {
+        "filename": "Banda Horizonte - Maré Alta [MP3 320 kbps].mp3",
+        "videoSize": 60817408
+      },
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.tracker.cl:1337/announce"
+      ]
+    }
+  ]
+}

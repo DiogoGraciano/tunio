@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "id": "duo-neblina-noturno-em-do",
+    "type": "music",
+    "name": "Duo Neblina - Noturno em Dó",
+    "poster": "https://diogograciano.github.io/tunio/posters/duo-neblina.svg",
+    "background": "https://diogograciano.github.io/tunio/posters/duo-neblina.svg",
+    "description": "Álbum fictício de piano e violoncelo em três noturnos minimalistas, gravado em alta resolução.",
+    "releaseInfo": "2025",
+    "genres": [
+      "Fictício"
+    ],
+    "videos": [
+      {
+        "id": "duo-neblina-noturno-em-do:1",
+        "title": "Noturno I — Andante",
+        "episode": 1,
+        "released": "2025-01-01T00:00:00.000Z",
+        "thumbnail": "https://diogograciano.github.io/tunio/posters/duo-neblina.svg"
+      },
+      {
+        "id": "duo-neblina-noturno-em-do:2",
+        "title": "Noturno II — Calmo",
+        "episode": 2,
+        "released": "2025-01-01T00:00:00.000Z",
+        "thumbnail": "https://diogograciano.github.io/tunio/posters/duo-neblina.svg"
+      },
+      {
+        "id": "duo-neblina-noturno-em-do:3",
+        "title": "Noturno III — Sereno",
+        "episode": 3,
+        "released": "2025-01-01T00:00:00.000Z",
+        "thumbnail": "https://diogograciano.github.io/tunio/posters/duo-neblina.svg"
+      }
+    ]
+  }
+}

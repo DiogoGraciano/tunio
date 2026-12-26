@@ -1,0 +1,49 @@
+{
+  "streams": [
+    {
+      "name": "Tunio Demo\nFLAC 16-bit/44.1 kHz",
+      "title": "Triângulo Elétrico - Circuitos Noturnos [FLAC 16-bit/44.1 kHz]",
+      "description": "Álbum fictício · 5 faixas · .flac",
+      "infoHash": "4f248282863d332d91039ebbe64ca4aeffd1fe3a",
+      "seeders": 92,
+      "behaviorHints": {
+        "filename": "Triângulo Elétrico - Circuitos Noturnos [FLAC 16-bit-44.1 kHz].flac",
+        "videoSize": 247463936
+      },
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.tracker.cl:1337/announce"
+      ]
+    },
+    {
+      "name": "Tunio Demo\nMP3 320 kbps",
+      "title": "Triângulo Elétrico - Circuitos Noturnos [MP3 320 kbps]",
+      "description": "Álbum fictício · 5 faixas · .mp3",
+      "infoHash": "e4c40de4a7797ee095045894e1abe7f4150a508c",
+      "seeders": 57,
+      "behaviorHints": {
+        "filename": "Triângulo Elétrico - Circuitos Noturnos [MP3 320 kbps].mp3",
+        "videoSize": 60817408
+      },
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.tracker.cl:1337/announce"
+      ]
+    },
+    {
+      "name": "Tunio Demo\nMP3 128 kbps",
+      "title": "Triângulo Elétrico - Circuitos Noturnos [MP3 128 kbps]",
+      "description": "Álbum fictício · 5 faixas · .mp3",
+      "infoHash": "32f55a16b700d2d7634ff32cc2525bcb04cad307",
+      "seeders": 21,
+      "behaviorHints": {
+        "filename": "Triângulo Elétrico - Circuitos Noturnos [MP3 128 kbps].mp3",
+        "videoSize": 25165824
+      },
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://open.tracker.cl:1337/announce"
+      ]
+    }
+  ]
+}
