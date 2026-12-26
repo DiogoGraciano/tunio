@@ -99,6 +99,7 @@ nenhum addon instalado.
 │   ├── icons/                  # Ícones gerados (desktop, Android, iOS)
 │   └── tauri.conf.json         # Janela, CSP, bundle
 ├── examples/demo-addon/        # Addon de demonstração (Bun, conteúdo fictício) + export-static.ts
+├── examples/test-seeder/       # Seeder local (libtorrent) para testar downloads BitTorrent
 ├── docs/                       # Addon de demonstração estático (servido pelo GitHub Pages)
 ├── src-tauri/gen/android/      # Projeto Android (customizado: ver notas na seção Android)
 ├── public/                     # Logo SVG
@@ -112,7 +113,11 @@ nenhum addon instalado.
 - **Bun** (1.1+) e dependências instaladas com `bun install`.
 - **Rust** estável (1.80+).
 - **Linux (desktop):** bibliotecas de desenvolvimento do Tauri v2 — `webkit2gtk-4.1`,
-  `libayatana-appindicator3` (opcional), `librsvg2`, compilador C e `pkg-config`.
+  `libayatana-appindicator3` (opcional), `librsvg2`, compilador C e `pkg-config`. Para **tocar
+  áudio**, o WebKitGTK usa GStreamer: instale também os plugins — no Arch, `gst-plugins-good` e
+  `gst-libav`; no Debian/Ubuntu, `gstreamer1.0-plugins-good` e `gstreamer1.0-libav` (o `.deb`
+  gerado já os lista em `Recommends`). Sem `gst-plugins-good` (que fornece o `autoaudiosink`) a
+  reprodução falha com "GStreamer element autoaudiosink not found".
 - **Windows (desktop):** Visual Studio Build Tools (MSVC) e WebView2 (já vem no Windows 11).
 - **Android:** Android Studio/SDK (platform + build-tools), NDK, Java 17+ e os alvos Rust
   instalados por `bun run tauri android init` (`aarch64-linux-android`, `armv7-linux-androideabi`,
@@ -266,6 +271,57 @@ Detalhes e limitações dos builds:
   `bun run tauri android build --apk --target aarch64`.
 - Os workflows fixam `ubuntu-24.04` (e não `ubuntu-latest`) para manter o build reproduzível
   enquanto o runner padrão muda de versão.
+
+---
+
+## Fontes para testar downloads BitTorrent
+
+O Tunio só baixa o que você manda baixar: cole um link magnético, um info hash ou a URL de um
+`.torrent` em **Novo magnet** (telas Buscar ou Downloads). Para testar o fluxo completo
+(metadados → seleção de áudio → download → Biblioteca → player), estas são opções lícitas:
+
+### 1. Seeder local (rápido, offline e determinístico)
+
+[`examples/test-seeder/seed.py`](examples/test-seeder/seed.py) gera dois tons WAV, cria um
+`.torrent`, sobe um tracker HTTP mínimo e semeia tudo em `127.0.0.1`:
+
+```bash
+python3 examples/test-seeder/seed.py     # requer libtorrent: pip install libtorrent
+```
+
+Em outra aba/terminal, no Tunio: **Novo magnet → `http://127.0.0.1:7021/test.torrent`**. O
+download (~1,8 MB) conclui em segundos; as faixas *01 Tom 440 Hz* e *02 Tom 660 Hz* aparecem na
+Biblioteca como `WAV 16-bit/44.1 kHz` e podem ser tocadas na hora. `Ctrl+C` encerra o seeder.
+
+### 2. Open License Music 2008-2013 (Jamendo) — catálogo real, licenças abertas
+
+Pacote do [Academic Torrents](https://academictorrents.com/details/3dc75c809c528b32b77d3081af3542892c85529b)
+com 2.733 MP3 + 438 OGG (12,94 GB) de artistas da Jamendo sob licenças Creative Commons, com
+seeders ativos (testado no Tunio: metadados resolvidos, ~9 MB/s com 4 pares):
+
+```text
+magnet:?xt=urn:btih:3dc75c809c528b32b77d3081af3542892c85529b&tr=https%3A%2F%2Facademictorrents.com%2Fannounce.php&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+```
+
+> É grande: o Tunio seleciona os 3.171 arquivos de áudio (12,9 GB). Use para observar progresso,
+> velocidade e peers e cancele quando quiser — não precisa baixar tudo.
+
+### 3. Por que não recomendamos os torrents do Archive.org
+
+Itens de domínio público/Creative Commons do [archive.org](https://archive.org) (por exemplo
+*The Open Goldberg Variations*, de Kimiko Ishizaka, CC0, ou gravações 78 rpm de domínio público)
+têm `.torrent` em `https://archive.org/download/<id>/<id>_archive.torrent`. O Tunio lê o
+`.torrent` e seleciona os arquivos de áudio corretamente, **mas** os enxames do archive.org hoje
+não têm seeders: o download é servido por *web seeds* (BEP 19, `url-list`), recurso que o
+`librqbit` ainda não implementa. Na prática, o download fica em 0 peers. Use as opções 1 e 2 para
+testar.
+
+### Dica: outros torrents
+
+Qualquer `.torrent`/magnet de conteúdo que você tenha direito de baixar funciona: torrents com
+arquivos de áudio soltos (`.flac`, `.mp3`, `.wav`, `.ogg`, `.m4a`, `.opus`…) são selecionados
+automaticamente (e filtrados pelo filtro de qualidade quando ativo). Torrents só com vídeo ou
+arquivos compactados são recusados com "Nenhum arquivo de áudio encontrado neste torrent.".
 
 ---
 
