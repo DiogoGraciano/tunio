@@ -1,6 +1,6 @@
 [package]
 name = "tunio"
-version = "0.1.0"
+version = "0.1.1"
 description = "Player e gerenciador de downloads de música via addons no estilo Stremio e BitTorrent"
 authors = ["Tunio contributors"]
 edition = "2021"
